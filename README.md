@@ -12,7 +12,7 @@
 <!-- ABOUT ME -->
 ### ⚡ About Me
 - 🔭 Currently working as a **Full-Stack / MERN Stack Developer**.
-- 💼 Over **2+ years of experience** building high-performance web applications.
+- 💼 Over **4+ years of experience** building high-performance web applications.
 - 🎯 Specializing in **React, Node.js, Express, and MongoDB**.
 - ⚡ Fun fact: I love crafting clean code and optimizing complex web architectures.
 
